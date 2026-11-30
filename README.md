@@ -22,7 +22,6 @@
 
 ## 🌷 Current Goals
 
-- Contribute to GSSoC
 - Build meaningful projects
 - Learn Web Development
 - Improve problem-solving skills
