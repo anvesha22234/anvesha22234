@@ -1,6 +1,6 @@
 # 🌷 Hi, I'm Anvesha Singh
 
-🎓 First-Year Computer Science Engineering Student
+🎓 Second-Year Computer Science Engineering Student
 
 ✨ Welcome to my GitHub profile!
 
